@@ -1,0 +1,22 @@
+{"session_id":"session_1776315048880_llsjz5m6","role":"ai","message":"✅ Image decompressed! Metrics calculated | Compression: 96.71% | Space Saved: 3.29%","fileId":"1776315061812_cldbwz4q","timestamp":1776315061853,"_id":"0nheB02o6wElnFGU"}
+{"session_id":"session_1776314377302_z33cou2i","role":"user","message":"📦 [IMAGE_UPLOAD: C2025801.jpeg]","fileId":"1776314594467_ogg4k9v3","timestamp":1776314594503,"_id":"1KBbP8JXTcIgvTyG"}
+{"session_id":"session_1775741287040_4ng5hxzc","role":"user","message":"What can you do?","timestamp":1775741300815,"_id":"1Tm1xJBiv32PlbrJ"}
+{"session_id":"session_1775741287040_4ng5hxzc","role":"user","message":"what is 2+3","timestamp":1775741308134,"_id":"1cwvCX66h8NWKWkv"}
+{"session_id":"session_1776315048880_llsjz5m6","role":"user","message":"📦 [IMAGE_UPLOAD: nandini_passport_new.jpg] - Size: 56.58KB → 54.72KB (96.71%)","fileId":"1776315061812_cldbwz4q","timestamp":1776315061824,"_id":"1eNisOZtlA1bEzUW"}
+{"session_id":"session_1775741287040_4ng5hxzc","role":"ai","message":"I know about science, history, programming, math, geography, and general trivia. Just ask!","timestamp":1775741300816,"_id":"6E9EjChf82AMdLvl"}
+{"session_id":"session_1776315186842_drxnwta5","role":"ai","message":"✅ Image decompressed! MSE: 0 | PSNR: InfinitydB | Compression: 96.71% | Space Saved: 3.29%","fileId":"1776315199103_n5757o3s","timestamp":1776315199201,"_id":"9O8ObamQ0y4g31Vz"}
+{"session_id":"session_1776312524396_tp4enzct","role":"ai","message":"Hey there! 👋 How can I help you today?","timestamp":1776312537575,"_id":"AyCl0tSnHnBSsU6U"}
+{"session_id":"session_1775741287040_4ng5hxzc","role":"user","message":"so tell me the addition of 2+3","timestamp":1775741332293,"_id":"JS426x3H5wgSZcqB"}
+{"session_id":"session_1776314377302_z33cou2i","role":"user","message":"📦 [IMAGE_UPLOAD: C2025801.jpeg] - Size: 96.55KB → 96.05KB (99.49%)","fileId":"1776315043111_xg3fsvv6","timestamp":1776315043148,"_id":"PSSBmU5hHjJvyMcT"}
+{"session_id":"session_1776312524396_tp4enzct","role":"ai","message":"Hello! Great to see you. What's on your mind?","timestamp":1776312610951,"_id":"TKSkLlsM9JdY2UaW"}
+{"session_id":"session_1776315186842_drxnwta5","role":"user","message":"📦 [IMAGE_UPLOAD: nandini_passport_new.jpg] - Size: 56.58KB → 54.72KB (96.71%)","fileId":"1776315199103_n5757o3s","timestamp":1776315199139,"_id":"WVYoYnIi0nUULaqy"}
+{"session_id":"session_1776314377302_z33cou2i","role":"ai","message":"✅ Image decompressed! Metrics calculated | Compression: 99.49% | Space Saved: 0.51%","fileId":"1776315043111_xg3fsvv6","timestamp":1776315043230,"_id":"e7RG1AyJXx9u1Dpa"}
+{"session_id":"session_1775741287040_4ng5hxzc","role":"ai","message":"I want to give you the best answer! I know about AI, programming, space, history, geography, jokes, and general trivia. What else can I help with? 😊","timestamp":1775741308135,"_id":"eVlmF3DurpEEq28k"}
+{"session_id":"session_1775742460257_nnj0pv9k","role":"user","message":"Tell me a joke! 😄","timestamp":1775742468388,"_id":"hPXQNstLl7OELoav"}
+{"session_id":"session_1775742460257_nnj0pv9k","role":"ai","message":"What do you call a fake noodle? An Impasta! 🍝","timestamp":1775742468389,"_id":"jsq24URznN5vord5"}
+{"session_id":"session_1775741287040_4ng5hxzc","role":"ai","message":"Great question! I'm a locally-powered AI with knowledge on science, tech, history, culture, and more. Try asking me about those! 🌟","timestamp":1775741332294,"_id":"jvuKkmiCOla2kTLQ"}
+{"session_id":"session_1776312524396_tp4enzct","role":"user","message":"hi","timestamp":1776312537574,"_id":"lBwVsmgAS4Dd7ABW"}
+{"session_id":"session_1776314377302_z33cou2i","role":"ai","message":"✅ Image decompressed successfully! Original: C2025801.jpeg","fileId":"1776314594467_ogg4k9v3","timestamp":1776314594576,"_id":"yKvfzU5EvELuofGZ"}
+{"session_id":"session_1776312524396_tp4enzct","role":"user","message":"hi","timestamp":1776312610950,"_id":"yMSwKWIrLboLfBVu"}
+{"$$indexCreated":{"fieldName":"session_id","unique":false,"sparse":false}}
+{"$$indexCreated":{"fieldName":"session_id"}}

@@ -1,0 +1,8 @@
+{"room":"general","username":"aditya","message":"me fine wht abt u","timestamp":1775742164803,"_id":"PvLvsz9SBoqFA0wz"}
+{"room":"general","username":"Nandini","message":"Hii whats up","timestamp":1775742156574,"_id":"TCLsxrnRxoVx9kpL"}
+{"room":"general","username":"nandini","message":"hii","timestamp":1775741232511,"_id":"VyICQKEQrDYO14mv"}
+{"room":"general","username":"Nandini","message":"Hii","timestamp":1775742130360,"_id":"ZtwKEbsuTpK3476u"}
+{"room":"nandini","username":"nandini","message":"hii","timestamp":1775741256139,"_id":"dJdQBUxvlGXYHilI"}
+{"room":"nandini","username":"nandini","message":"hello","timestamp":1775741266022,"_id":"sgBrmvGe7wxUC1Pd"}
+{"$$indexCreated":{"fieldName":"room","unique":false,"sparse":false}}
+{"$$indexCreated":{"fieldName":"room"}}
